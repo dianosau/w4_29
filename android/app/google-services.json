@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1050611670646",
+    "project_id": "w4-manatsawi",
+    "storage_bucket": "w4-manatsawi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1050611670646:android:44374a7d4031b84738c957",
+        "android_client_info": {
+          "package_name": "com.example.w4_29_manatsawi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzEFSPekM9JDxR9mhPOhkoAE8hkWHv-0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
